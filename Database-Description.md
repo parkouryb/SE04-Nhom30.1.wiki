@@ -1,7 +1,8 @@
 # Database Description  
 ## I. Giới thiệu 
     Đây là mô tả về cơ sở dữ liệu.
-    Project sử dụng cơ sở dữ liệu là MySQL và Hibernate framwork để có thể tương tác với cơ sở dữ liệu sử dụng ngôn ngữ lập trình là Java
+    Project sử dụng cơ sở dữ liệu MySQL và Hibernate framwork  
+    để có thể tương tác với cơ sở dữ liệu sử dụng ngôn ngữ lập trình Java
 ## II. Thành phần
     Cơ sở dữ liệu có 5 thực thể chính và 1 thực thể phụ.
 ### Thực thể chính
