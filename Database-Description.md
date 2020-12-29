@@ -14,4 +14,4 @@
     1. StudentObject (Sinh viên_Môn học)
 
 ### Bảng quan hệ thực thể
-https://user-images.githubusercontent.com/42836577/103293278-211fae80-4a22-11eb-8eaf-ed9728701fe6.png
+![Database](https://user-images.githubusercontent.com/42836577/103293278-211fae80-4a22-11eb-8eaf-ed9728701fe6.png)
