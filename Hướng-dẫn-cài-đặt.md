@@ -5,9 +5,11 @@
     IDE: IntelliJ IDEA
     Database: MySQL
 ## 📢 Hướng dẫn cài đặt  
-    Đầu tiên là cài đặt hết theo yêu cầu ở trên, IDE mình mới test được trên Netbeans và IntelIJ, Eclipse chắc sẽ chạy được.  
+    Đầu tiên là cài đặt hết theo yêu cầu ở trên, IDE mình mới test được trên Netbeans và IntelIJ,  
+    Eclipse chắc sẽ chạy được.  
     Cài đặt thông tin của database tại file hibernate.cfg.xml.  
-    Tạo database có tên là studentmanager hoặc tên gì tùy bạn chọn, miễn là chỉnh nó trong file hibernate.cfg.xml là được.  
+    Tạo database có tên là studentmanager hoặc tên gì tùy bạn chọn,  
+    miễn là chỉnh nó trong file hibernate.cfg.xml là được.  
     Chạy file CreateExampleDatabase.java để tự động tạo ra các table cho database.  
 ## 📢 Hướng dẫn sử dụng
     Đăng và Nhung phụ trách
