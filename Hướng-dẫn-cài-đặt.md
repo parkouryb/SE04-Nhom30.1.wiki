@@ -11,8 +11,6 @@
     Tạo database có tên là studentmanager hoặc tên gì tùy bạn chọn,  
     miễn là chỉnh nó trong file hibernate.cfg.xml là được.  
     Chạy file CreateExampleDatabase.java để tự động tạo ra các table cho database.  
-## 📢 Hướng dẫn sử dụng
-    Đăng và Nhung phụ trách
 ## 📢 Đặc biệt
     Đối với những người sử dụng IDE là Netbeans thì yêu cầu cài đặt version Netbeans 11  
     Nếu gặp phải lỗi error: "Cannot run program "cmd""
